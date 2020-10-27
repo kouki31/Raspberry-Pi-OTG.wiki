@@ -1,0 +1,1 @@
+https://magpi.raspberrypi.org/articles/pi-zero-w-smart-usb-flash-drive
